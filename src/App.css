@@ -1,0 +1,16 @@
+/* App-specific CSS triggers */
+.cursor-flash {
+  animation: typewriter-cursor 0.8s infinite;
+}
+
+.splash-main {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+@media (max-width: 900px) {
+  .splash-main {
+    flex-direction: column;
+  }
+}
